@@ -1,0 +1,14 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Hexagonus Software",
+    "description": "",
+    "home_page_url": "https://portafoliotd.site",
+    "feed_url": "https://portafoliotd.site/feed.json",
+    "user_comment": "",
+    "icon": "https://portafoliotd.site/media/website/text44-2.png",
+    "author": {
+        "name": "yo(yo)"
+    },
+    "items": [
+    ]
+}

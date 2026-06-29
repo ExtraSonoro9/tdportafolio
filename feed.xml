@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Hexagonus Software</title>
+    <link href="https://portafoliotd.site/feed.xml" rel="self" />
+    <link href="https://portafoliotd.site" />
+    <updated>1969-12-31T21:00:00-03:00</updated>
+    <author>
+        <name>yo(yo)</name>
+    </author>
+    <id>https://portafoliotd.site</id>
+
+</feed>
